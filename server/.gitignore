@@ -1,0 +1,6 @@
+.env
+interview_logs
+uploads
+bin
+lib
+__pycache__
